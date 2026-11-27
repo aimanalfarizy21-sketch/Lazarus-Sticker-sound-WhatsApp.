@@ -1,12 +1,6 @@
 # Lazarus-Sticker-sound-WhatsApp.
 A Firefox extension that allows users to upload and send sound-enabled stickers directly through WhatsApp Web. Enhance your conversations by combining stickers with audio for a more fun, interactive, and expressive messaging experience.
 
-# Lazarus Sticker for WhatsApp
-
-**Lazarus Sticker for WhatsApp** is a Firefox extension that allows users to create and send stickers with sound directly through WhatsApp Web.
-
-Combine images and audio to make your conversations more fun, unique, and expressive!
-
 ## ✨ Features
 
 - Upload images to create stickers.
